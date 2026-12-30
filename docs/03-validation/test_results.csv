@@ -1,0 +1,9 @@
+test_id,expected_condition,actual_result,evidence,status,notes
+T1,"Datetime filter respected",,,NOT_RUN,
+T2,"lookup unique",,,NOT_RUN,
+T3,"no join expansion",,,NOT_RUN,
+T4,"positive hours",,,NOT_RUN,
+T5,"fare totals reconcile",,,NOT_RUN,
+T6,"five manual duration checks",,,NOT_RUN,
+T7,"≥100 trips/group",,,NOT_RUN,
+T8,"cannot claim profit or driver net earning.",,,NOT_RUN,

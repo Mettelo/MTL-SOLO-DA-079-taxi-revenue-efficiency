@@ -1,0 +1,3 @@
+# Analysis workspace
+
+Use DuckDB SQL (free) plus optional Excel/LibreOffice for aggregated results. Save your executable SQL, notebook/script or workbook here. Follow the [workflow](../project/GETTING_STARTED.md); produce `outputs/zone_time_summary.csv`, with the columns pickup_zone,time_band,trip_count,sum_fare_usd,occupied_hours,fare_per_occupied_hour,avg_fare_usd. No pre-completed solution is provided.
